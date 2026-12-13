@@ -16,7 +16,7 @@
 **내 주변**
 ![내 주변](previews/full-local-map.png)
 
-**장소 진입 연출**
+**장소 진입 연출** (실제로 보면 부드러운 모션^^;) 
 <img width="960" height="540" alt="full-arrive" src="https://github.com/user-attachments/assets/8c3fc1cc-3d95-4dc8-af6d-bdb647a382b0" />
 
 **전투**
