@@ -17,7 +17,7 @@
 ![내 주변](previews/full-local-map.png)
 
 **장소 진입 연출**
-![장소 진입](previews/full-arrive.gif)
+<img width="1000" height="563" alt="full-arrive" src="https://github.com/user-attachments/assets/053eca00-5f2a-4f2b-a57f-10ca98097ddb" />
 
 **전투**
 ![전투](previews/full-combat.png)
