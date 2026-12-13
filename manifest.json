@@ -1,0 +1,15 @@
+{
+  "kind": "marinara.personal-extension",
+  "version": 1,
+  "config": {
+    "name": "마리나라 게임 UI",
+    "version": "1.40.0",
+    "description": "마리나라 게임 모드 화면을 맑은 유리 테마로 바꾸고 장소 알약·작은 지도·선택지 창·주사위 트레이·전투 화면 정리 등을 더하는 비공식 확장입니다. 데이터는 마리나라 자체 기능으로만 읽고 바꿉니다.",
+    "runtime": "client",
+    "capabilities": [
+      "full_page_access"
+    ],
+    "jsPath": "extension.js",
+    "cssPath": "extension.css"
+  }
+}
